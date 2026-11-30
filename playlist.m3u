@@ -538,4 +538,5 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000356/index.m3u8
 #EXTINF:-1 tvg-id="671" group-title="其他",EETV生态环境 
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000671/index.m3u8
 
+#EXTINF:-1 tvg-id="tk" group-title="测试",ZZ测试频道
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000311/index.m3u8
