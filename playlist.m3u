@@ -73,7 +73,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000382/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000365/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/1c7068656787c24fc52d825b613169d3101126.png" tvg-chno="35" tvg-id="山东卫视4K" group-title="4K",山东卫视-4K
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000005/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86-4K-4f6106d6.png" tvg-chno="36" tvg-id="江苏卫视4K" group-title="4K",江苏卫视-4K
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297087448550656.png" tvg-chno="36" tvg-id="江苏卫视4K" group-title="4K",江苏卫视-4K
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000007/index.m3u8
 #EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86-4K-23b04627.png" tvg-chno="37" tvg-id="湖南卫视4K" group-title="4K",湖南卫视-4K
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000006/index.m3u8
@@ -95,7 +95,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000012/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000013/index.m3u8
 #EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86-4K-520edc65.png" tvg-id="重庆卫视4K" group-title="4K",重庆卫视-4K
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000014/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86-4K-e27578ef.png" tvg-id="江西卫视4K" group-title="4K",江西卫视-4K
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297294219349760.png" tvg-id="江西卫视4K" group-title="4K",江西卫视-4K
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000015/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/ad1dc38867f5261123133e5520467cef321263.png" tvg-id="天津卫视4K" group-title="4K",天津卫视-4K
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000016/index.m3u8
@@ -103,7 +103,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000016/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000324/index.m3u8
 #EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86-1d0abe03.png" tvg-chno="45" tvg-id="浙江卫视" group-title="各卫视",浙江卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000305/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86-c1d08291.png" tvg-chno="46" tvg-id="江苏卫视" group-title="各卫视",江苏卫视
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297019228196608.png" tvg-chno="46" tvg-id="江苏卫视" group-title="各卫视",江苏卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000304/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/3bbaa24fb8ff22de854e098c092e280a25994.png" tvg-chno="47" tvg-id="东方卫视" group-title="各卫视",东方卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000309/index.m3u8
@@ -119,11 +119,11 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000307/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000327/index.m3u8
 #EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86-8359ba7a.png" tvg-chno="53" tvg-id="湖北卫视" group-title="各卫视",湖北卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000325/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86-5b53e311.png" tvg-chno="54" tvg-id="江西卫视" group-title="各卫视",江西卫视
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297237050985728.png" tvg-chno="54" tvg-id="江西卫视" group-title="各卫视",江西卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000335/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86-1c7ab3f9.png" tvg-chno="55" tvg-id="河北卫视" group-title="各卫视",河北卫视
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dadc5d586dt84a8etl5395.png" tvg-chno="55" tvg-id="河北卫视" group-title="各卫视",河北卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000330/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86-a43403b1.png" tvg-chno="56" tvg-id="河南卫视" group-title="各卫视",河南卫视
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dadd216439doh2i989a2852.png" tvg-chno="56" tvg-id="河南卫视" group-title="各卫视",河南卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000358/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/abd86e688bfb6332af84b0de905b5de113370.png" tvg-chno="57" tvg-id="四川卫视" group-title="各卫视",四川卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000348/index.m3u8
@@ -157,7 +157,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000395/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000366/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/77b9dd8942ad89d05aed9779a5dea7eb28654.png" tvg-chno="72" tvg-id="内蒙古卫视" group-title="各卫视",内蒙古卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000398/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86-314b4638.png" tvg-chno="73" tvg-id="新疆卫视" group-title="各卫视",新疆卫视
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297724202618112.png" tvg-chno="73" tvg-id="新疆卫视" group-title="各卫视",新疆卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000393/index.m3u8
 #EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86-891a01db.png" tvg-chno="74" tvg-id="西藏卫视" group-title="各卫视",西藏卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000392/index.m3u8
@@ -171,15 +171,15 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000078/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000075/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/b3e36cb332dfc7630a7f12099735000f46432.png" tvg-chno="79" tvg-id="延边卫视" group-title="各卫视",延边卫视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000668/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B5%8E%E5%8D%97%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88-8a62be17.png" tvg-chno="80" tvg-id="济南新闻" group-title="地市县台",济南新闻综合
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dae248581cnj8k8qcm27146.png" tvg-chno="80" tvg-id="济南新闻" group-title="地市县台",济南新闻综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000312/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B5%8E%E5%8D%97%E7%94%9F%E6%B4%BB-6cf1a3ce.png" tvg-chno="81" tvg-id="济南生活" group-title="地市县台",济南生活
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dae008453ffo6dyoj1n7276.png" tvg-chno="81" tvg-id="济南生活" group-title="地市县台",济南生活
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000063/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B5%8E%E5%8D%97%E9%83%BD%E5%B8%82-6cf1a3ce.png" tvg-chno="82" tvg-id="济南都市" group-title="地市县台",济南都市
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dade125e62k3re03e7v97.png" tvg-chno="82" tvg-id="济南都市" group-title="地市县台",济南都市
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000062/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B5%8E%E5%8D%97%E6%95%99%E8%82%B2-6cf1a3ce.png" tvg-chno="83" tvg-id="济南教育" group-title="地市县台",济南教育
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dadf17e2689s7illigj1850.png" tvg-chno="83" tvg-id="济南教育" group-title="地市县台",济南教育
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000069/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B5%8E%E5%8D%97%E6%96%87%E6%97%85%E4%BD%93%E8%82%B2-6e26dace.png" tvg-chno="84" tvg-id="64" group-title="地市县台",济南文旅体育
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dae1017182r3azer0dv9187.png" tvg-chno="84" tvg-id="64" group-title="地市县台",济南文旅体育
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000064/index.m3u8
 #EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B5%8E%E5%8D%97%E9%B2%81%E4%B8%AD-6cf1a3ce.png" tvg-chno="85" tvg-id="济南鲁中" group-title="地市县台",济南鲁中
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000244/index.m3u8
@@ -441,21 +441,21 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002000/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000334/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/caad2122feddf40a387de22f848da67226031.png" tvg-chno="214" tvg-id="北京纪实科教" group-title="其他",北京纪实科教
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000332/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95-8fb95985.png" tvg-chno="215" tvg-id="求索纪录" group-title="其他",求索纪录
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297513346567424.png" tvg-chno="215" tvg-id="求索纪录" group-title="其他",求索纪录
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000667/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/3aa2f28f4d128f08a86108177a98fe5e7279.png" tvg-chno="216" tvg-id="书画" group-title="其他",书画
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000651/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/05252db44517271f4d52d54e46d5e69630040.png" tvg-chno="217" tvg-id="文物宝库" group-title="其他",文物宝库
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000658/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%A2%A8%E5%9B%AD-480bbe27.png" tvg-chno="218" tvg-id="梨园" group-title="其他",梨园频道
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297449786084608.png" tvg-chno="218" tvg-id="梨园" group-title="其他",梨园频道
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000656/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C-80607ebe.png" tvg-chno="219" tvg-id="武术世界" group-title="其他",武术世界
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297649606921984.png" tvg-chno="219" tvg-id="武术世界" group-title="其他",武术世界
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000657/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/04d0c41c5edd3a1a93f569312be86d3083129.png" tvg-chno="220" tvg-id="四海钓鱼" group-title="其他",四海钓鱼
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000674/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93-741e9406.png" tvg-chno="221" tvg-id="快乐垂钓" group-title="其他",快乐垂钓
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297394756816640.png" tvg-chno="221" tvg-id="快乐垂钓" group-title="其他",快乐垂钓
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000648/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B1%BD%E6%91%A9-20b94b78.png" tvg-chno="222" tvg-id="汽摩" group-title="其他",汽摩
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dae337309dhne0uc4eg9987.png" tvg-chno="222" tvg-id="汽摩" group-title="其他",汽摩
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000711/index.m3u8
 #EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8B-4fa31af1.png" tvg-chno="223" tvg-id="财富天下" group-title="其他",财富天下
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000607/index.m3u8
@@ -463,7 +463,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000607/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000643/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/d2e5dc37f680699ad201f500358096bf30260.png" tvg-chno="225" tvg-id="中国交通" group-title="其他",中国交通
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000073/index.m3u8
-#EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E6%B3%95%E6%B2%BB%E5%A4%A9%E5%9C%B0-ba434dc5.png" tvg-chno="226" tvg-id="法治天地" group-title="其他",法治天地
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dad9ea9b4drx5egab7z1984.png" tvg-chno="226" tvg-id="法治天地" group-title="其他",法治天地
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002010/index.m3u8
 #EXTINF:-1 tvg-logo="https://zjn-0903.github.io/sdcmcc/%E7%B2%BE%E5%BD%A9%E5%BD%B1%E8%A7%86-81e8cd83.png" tvg-chno="227" tvg-id="精彩影视" group-title="其他",精彩影视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002012/index.m3u8
