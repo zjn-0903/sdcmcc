@@ -213,6 +213,16 @@ http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001074/index.m3u8
 #EXTINF:-1 tvg-chno="100" tvg-id="莱西综合" group-title="地市县台",莱西综合
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001067/index.m3u8
+#EXTINF:-1 tvg-chno="251" tvg-id="1022" group-title="地市县台",崂山综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001022/index.m3u8
+#EXTINF:-1 tvg-chno="252" tvg-id="1080" group-title="地市县台",即墨新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001080/index.m3u8
+#EXTINF:-1 tvg-chno="253" tvg-id="1086" group-title="地市县台",黄岛综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001086/index.m3u8
+#EXTINF:-1 tvg-chno="254" tvg-id="1087" group-title="地市县台",黄岛生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001087/index.m3u8
+#EXTINF:-1 tvg-chno="255" tvg-id="1054" group-title="地市县台",平度综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001054/index.m3u8
 #EXTINF:-1 tvg-chno="101" tvg-id="淄博新闻综合" group-title="地市县台",淄博新闻综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000292/index.m3u8
 #EXTINF:-1 tvg-chno="102" tvg-id="淄博民生" group-title="地市县台",淄博民生
@@ -233,6 +243,8 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001019/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001023/index.m3u8
 #EXTINF:-1 tvg-chno="110" tvg-id="沂源综合" group-title="地市县台",沂源综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001002/index.m3u8
+#EXTINF:-1 tvg-chno="256" tvg-id="1020" group-title="地市县台",桓台综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001020/index.m3u8
 #EXTINF:-1 tvg-chno="111" tvg-id="枣庄新闻综合" group-title="地市县台",枣庄新闻综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001025/index.m3u8
 #EXTINF:-1 tvg-chno="112" tvg-id="1026" group-title="地市县台",枣庄经济生活
@@ -243,6 +255,8 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001028/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000226/index.m3u8
 #EXTINF:-1 tvg-chno="115" tvg-id="东营公共" group-title="地市县台",东营公共
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000227/index.m3u8
+#EXTINF:-1 tvg-chno="257" tvg-id="1043" group-title="地市县台",广饶综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001043/index.m3u8
 #EXTINF:-1 tvg-chno="116" tvg-id="烟台新闻" group-title="地市县台",烟台新闻
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000280/index.m3u8
 #EXTINF:-1 tvg-chno="117" tvg-id="烟台影视" group-title="地市县台",烟台影视
@@ -255,6 +269,18 @@ http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001113/index.m3u8
 #EXTINF:-1 tvg-chno="121" tvg-id="1055" group-title="地市县台",栖霞综合
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001055/index.m3u8
+#EXTINF:-1 tvg-chno="258" tvg-id="1088" group-title="地市县台",蓬莱综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001088/index.m3u8
+#EXTINF:-1 tvg-chno="259" tvg-id="1090" group-title="地市县台",长岛综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001090/index.m3u8
+#EXTINF:-1 tvg-chno="260" tvg-id="1091" group-title="地市县台",海阳综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001091/index.m3u8
+#EXTINF:-1 tvg-chno="261" tvg-id="1092" group-title="地市县台",海阳综艺
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001092/index.m3u8
+#EXTINF:-1 tvg-chno="262" tvg-id="1076" group-title="地市县台",牟平综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001076/index.m3u8
+#EXTINF:-1 tvg-chno="263" tvg-id="1077" group-title="地市县台",牟平生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001077/index.m3u8
 #EXTINF:-1 tvg-chno="122" tvg-id="潍坊新闻综合" group-title="地市县台",潍坊新闻
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000215/index.m3u8
 #EXTINF:-1 tvg-chno="123" tvg-id="217" group-title="地市县台",潍坊影视
@@ -263,12 +289,18 @@ http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000218/index.m3u8
 #EXTINF:-1 tvg-chno="125" tvg-id="216" group-title="地市县台",潍坊生活
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000216/index.m3u8
+#EXTINF:-1 tvg-chno="264" tvg-id="1106" group-title="地市县台",潍坊高新
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001106/index.m3u8
 #EXTINF:-1 tvg-chno="126" tvg-id="1042" group-title="地市县台",青州综合
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001042/index.m3u8
+#EXTINF:-1 tvg-chno="265" tvg-id="1057" group-title="地市县台",青州文化旅游
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001057/index.m3u8
 #EXTINF:-1 tvg-chno="127" tvg-id="1004" group-title="地市县台",诸城综合
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001004/index.m3u8
 #EXTINF:-1 tvg-chno="128" tvg-id="702" group-title="地市县台",寿光综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000702/index.m3u8
+#EXTINF:-1 tvg-chno="266" tvg-id="1045" group-title="地市县台",寿光蔬菜
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001045/index.m3u8
 #EXTINF:-1 tvg-chno="129" tvg-id="1015" group-title="地市县台",安丘综合
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001015/index.m3u8
 #EXTINF:-1 tvg-chno="130" tvg-id="1089" group-title="地市县台",高密综合
@@ -277,6 +309,10 @@ http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001083/index.m3u8
 #EXTINF:-1 tvg-chno="132" tvg-id="1085" group-title="地市县台",临朐综合
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001085/index.m3u8
+#EXTINF:-1 tvg-chno="267" tvg-id="1027" group-title="地市县台",奎文频道
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001027/index.m3u8
+#EXTINF:-1 tvg-chno="268" tvg-id="1033" group-title="地市县台",昌乐新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001033/index.m3u8
 #EXTINF:-1 tvg-chno="133" tvg-id="济宁综合" group-title="地市县台",济宁综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000240/index.m3u8
 #EXTINF:-1 tvg-chno="134" tvg-id="济宁生活" group-title="地市县台",济宁生活
@@ -335,12 +371,20 @@ http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000275/index.m3u8
 #EXTINF:-1 tvg-chno="161" tvg-id="乳山综合" group-title="地市县台",乳山综合
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001049/index.m3u8
+#EXTINF:-1 tvg-chno="269" tvg-id="1053" group-title="地市县台",荣成综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001053/index.m3u8
+#EXTINF:-1 tvg-chno="270" tvg-id="1017" group-title="地市县台",文登综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001017/index.m3u8
 #EXTINF:-1 tvg-chno="162" tvg-id="日照新闻" group-title="地市县台",日照新闻
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000262/index.m3u8
 #EXTINF:-1 tvg-chno="163" tvg-id="日照科教" group-title="地市县台",日照科教
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000263/index.m3u8
 #EXTINF:-1 tvg-chno="164" tvg-id="莒县综合" group-title="地市县台",莒县综合
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001014/index.m3u8
+#EXTINF:-1 tvg-chno="271" tvg-id="1044" group-title="地市县台",岚山综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001044/index.m3u8
+#EXTINF:-1 tvg-chno="272" tvg-id="1068" group-title="地市县台",五莲新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001068/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.meituan.net/content/ea2eff201eb9e035904408756139b94415121.png" tvg-chno="165" tvg-id="临沂综合" group-title="地市县台",临沂综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000120/index.m3u8
 #EXTINF:-1 tvg-chno="166" tvg-id="256" group-title="地市县台",临沂经济生活
@@ -385,6 +429,10 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001056/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001069/index.m3u8
 #EXTINF:-1 tvg-chno="186" tvg-id="夏津公共" group-title="地市县台",夏津公共
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001070/index.m3u8
+#EXTINF:-1 tvg-chno="273" tvg-id="1059" group-title="地市县台",武城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001059/index.m3u8
+#EXTINF:-1 tvg-chno="274" tvg-id="1064" group-title="地市县台",平原综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001064/index.m3u8
 #EXTINF:-1 tvg-chno="187" tvg-id="聊城综合" group-title="地市县台",聊城综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000250/index.m3u8
 #EXTINF:-1 tvg-chno="188" tvg-id="聊城民生" group-title="地市县台",聊城民生
@@ -413,6 +461,10 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001009/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001036/index.m3u8
 #EXTINF:-1 tvg-chno="200" tvg-id="无棣综合" group-title="地市县台",无棣综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001024/index.m3u8
+#EXTINF:-1 tvg-chno="275" tvg-id="沾化综合" group-title="地市县台",沾化综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001035/index.m3u8
+#EXTINF:-1 tvg-chno="276" tvg-id="1102" group-title="地市县台",博兴综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001102/index.m3u8
 #EXTINF:-1 tvg-chno="201" tvg-id="菏泽-1" group-title="地市县台",菏泽一套
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000232/index.m3u8
 #EXTINF:-1 tvg-chno="202" tvg-id="菏泽-2" group-title="地市县台",菏泽二套
