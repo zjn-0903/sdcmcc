@@ -2,12 +2,12 @@
 #
 # 放在 zjn-0903/sdcmcc 仓库的 .github/workflows/epg.yml
 #
-# 它每 3 小时做一次：
+# 它每 12 小时做一次：
 #   1. 从 jsDelivr 拿 sggc 的完整节目单（3.9 MB / 598 频道）
-#   2. 用仓库里的 playlist.m3u 瘦身，只留我们 257 个台里能对上的 ~151 个频道（~270 KB）
+#   2. 用仓库里的 playlist.m3u 瘦身，只留我们 282 个台里能对上的 152 个频道（~282 KB）
 #   3. 有变化就提交到 epg/sdcmcc-epg.xml.gz
 #
-# 客户端拿到的永远是 ≤3 小时前的节目单，体积却只有 1/14 —— 既实时、又快。
+# 客户端拿到的永远是 ≤12 小时前的节目单，体积却只有 1/14 —— 够实时、也够轻。
 # Actions 跑在 GitHub 的服务器上，回源 raw.githubusercontent 是内网级速度，不会像国内那样卡。
 #
 # 客户端那边把清单头部改成：
@@ -18,8 +18,9 @@ name: epg
 
 on:
   schedule:
-    # 每 3 小时一次（UTC）。注意 GitHub 的定时任务在高峰期可能延迟几分钟到十几分钟。
-    - cron: "17 */3 * * *"
+    # 每 12 小时一次（UTC）：北京时间 08:17 / 20:17。
+    # 注意 GitHub 的定时任务在高峰期可能延迟几分钟到十几分钟。
+    - cron: "17 */12 * * *"
   workflow_dispatch: {}   # 也可以在 Actions 页面手动点一下
 
 permissions:
