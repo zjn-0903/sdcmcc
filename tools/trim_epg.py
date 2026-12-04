@@ -97,8 +97,13 @@ def trim(xml_path: str, out_path: str, want_ids, want_names) -> tuple[int, int]:
     in_channel = False
     buf = []
     cur = None
-    with open(xml_path, "r", encoding="utf-8", errors="replace") as src, \
-            gzip.open(out_path, "wt", encoding="utf-8") as dst:
+    # gzip 头里的 mtime 固定为 0：同样的内容永远压出同样字节，定时任务才不会每 3 小时
+    # 都产生一个「内容一样、sha 不同」的提交（否则 Pages 也会跟着天天重建）。
+    import io
+    raw_out = open(out_path, "wb")
+    gz_out = gzip.GzipFile(filename="", mode="wb", fileobj=raw_out, mtime=0, compresslevel=9)
+    dst = io.TextIOWrapper(gz_out, encoding="utf-8", newline="\n")
+    with open(xml_path, "r", encoding="utf-8", errors="replace") as src, dst:
         for line in src:
             t = line.strip()
             if t.startswith("<tv"):

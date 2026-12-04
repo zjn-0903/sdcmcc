@@ -47,6 +47,16 @@ jobs:
             --source "https://gcore.jsdelivr.net/gh/sggc/SD-EPG@main/EPG/sggc-desc.xml.gz" \
             --out epg/sdcmcc-epg.xml.gz
 
+      # 先自检再提交：源挂了/格式变了的时候，坏文件绝不能进仓库
+      - name: 产物自检
+        run: |
+          size=$(stat -c%s epg/sdcmcc-epg.xml.gz)
+          echo "产物 $size 字节"
+          if [ "$size" -lt 50000 ]; then
+            echo "::error::节目单异常偏小（$size 字节），可能是源出错，未提交"
+            exit 1
+          fi
+
       - name: 提交（没变化就不提交）
         id: commit
         run: |
@@ -82,13 +92,3 @@ jobs:
             out=$(curl -sS --max-time 30 "$URL") && echo "$out" && break
             echo "第 $i 次失败，重试"; sleep 5
           done
-
-      # 万一源挂了/格式变了，这一步会把体积异常的情况挡下来，避免把坏文件提交上去
-      - name: 产物自检
-        run: |
-          size=$(stat -c%s epg/sdcmcc-epg.xml.gz)
-          echo "产物 $size 字节"
-          if [ "$size" -lt 50000 ]; then
-            echo "::error::节目单异常偏小（$size 字节），可能是源出错，未提交"
-            exit 1
-          fi
