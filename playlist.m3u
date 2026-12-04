@@ -257,7 +257,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000227/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001043/index.m3u8
 #EXTINF:-1 tvg-chno="116" tvg-id="烟台新闻" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680901810852864.png",烟台新闻
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000280/index.m3u8
-#EXTINF:-1 tvg-chno="117" tvg-id="烟台影视" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679172587393792.png",烟台影视
+#EXTINF:-1 tvg-chno="117" tvg-id="烟台影视" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680901810852864.png",烟台影视
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000283/index.m3u8
 #EXTINF:-1 tvg-chno="118" tvg-id="烟台经济" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680901810852864.png",烟台经济
 http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000282/index.m3u8
